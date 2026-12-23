@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "schemaMode": "LAZY_MODULAR",
+  "updatedLabel": "mjp মডুলার ডেটা ইনডেক্স",
+  "lazyLinks": {
+    "jobCircularsUrl": "https://raw.githubusercontent.com/erfanali-dev/mjp/main/data/mjpjc.json?v=1",
+    "currentAffairsUrl": "https://raw.githubusercontent.com/erfanali-dev/mjp/main/data/mjpca.json?v=1",
+    "dailyMcqUrl": "https://raw.githubusercontent.com/erfanali-dev/mjp/main/data/mjpdm.json?v=1",
+    "examPapersUrl": "https://raw.githubusercontent.com/erfanali-dev/mjp/main/data/mjpep.json?v=1",
+    "mockTestsUrl": "https://raw.githubusercontent.com/erfanali-dev/mjp/main/data/mjpmt.json?v=1",
+    "studyMaterialsUrl": "https://raw.githubusercontent.com/erfanali-dev/mjp/main/data/mjpsm.json?v=1",
+    "flashcardsUrl": "https://raw.githubusercontent.com/erfanali-dev/mjp/main/data/mjpfc.json?v=1",
+    "vivaGuidesUrl": "https://raw.githubusercontent.com/erfanali-dev/mjp/main/data/mjpvg.json?v=1",
+    "videoSolutionsUrl": "https://raw.githubusercontent.com/erfanali-dev/mjp/main/data/mjpvs.json?v=1",
+    "announcementsUrl": "https://raw.githubusercontent.com/erfanali-dev/mjp/main/data/mjpan.json?v=1",
+    "subjectUrls": {
+      "BD_GK": "https://raw.githubusercontent.com/erfanali-dev/mjp/main/data/s/mjpsbd.json?v=1",
+      "INTL_GK": "https://raw.githubusercontent.com/erfanali-dev/mjp/main/data/s/mjpsin.json?v=1",
+      "BANGLA": "https://raw.githubusercontent.com/erfanali-dev/mjp/main/data/s/mjpsbn.json?v=1",
+      "ENGLISH": "https://raw.githubusercontent.com/erfanali-dev/mjp/main/data/s/mjpsen.json?v=1",
+      "SCIENCE_ICT": "https://raw.githubusercontent.com/erfanali-dev/mjp/main/data/s/mjpssc.json?v=1",
+      "MATH": "https://raw.githubusercontent.com/erfanali-dev/mjp/main/data/s/mjpsmt.json?v=1",
+      "GEO_ETHICS": "https://raw.githubusercontent.com/erfanali-dev/mjp/main/data/s/mjpsge.json?v=1"
+    },
+    "examPaperUrls": {
+      "bcs_46": "https://raw.githubusercontent.com/erfanali-dev/mjp/main/data/p/mjppb46.json?v=1"
+    }
+  }
+}
