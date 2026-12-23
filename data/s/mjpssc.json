@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "updatedLabel": "সাধারণ বিজ্ঞান ও তথ্যপ্রযুক্তি (টেস্ট ডেটা)",
+  "chapters": [
+    {
+      "id": "ch_sc_ict",
+      "subjectId": "SCIENCE_ICT",
+      "title": "Computer & ICT",
+      "titleBn": "কম্পিউটার ও তথ্যপ্রযুক্তি",
+      "description": "হার্ডওয়্যার, সফটওয়্যার ও নেটওয়ার্কিং।",
+      "sortOrder": 1,
+      "isPublished": true
+    }
+  ],
+  "topics": [
+    {
+      "id": "tp_sc_net",
+      "subjectId": "SCIENCE_ICT",
+      "chapterId": "ch_sc_ict",
+      "title": "Internet Protocols",
+      "titleBn": "ইন্টারনেট ও প্রোটোকল",
+      "summary": "HTTP, HTTPS, TCP/IP ও DNS।",
+      "sortOrder": 1,
+      "isPublished": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "mjp_s_sc_q1",
+      "questionText": "নিরাপদ ওয়েব ব্রাউজিংয়ে কোন প্রোটোকল ব্যবহৃত হয়?",
+      "optionA": "HTTP",
+      "optionB": "FTP",
+      "optionC": "HTTPS",
+      "optionD": "Telnet",
+      "correctOption": 2,
+      "explanation": "HTTPS (TLS এনক্রিপ্টেড) ব্রাউজার ও সার্ভারের মধ্যে নিরাপদ যোগাযোগ নিশ্চিত করে।",
+      "subjectCode": "SCIENCE_ICT",
+      "jobSectorCode": "BCS",
+      "chapterId": "ch_sc_ict",
+      "topicId": "tp_sc_net",
+      "yearTag": "ICT",
+      "difficulty": 1,
+      "source": "ICT",
+      "isPublished": true
+    }
+  ]
+}

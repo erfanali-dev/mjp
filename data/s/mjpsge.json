@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "updatedLabel": "ভূগোল, পরিবেশ ও নৈতিকতা (টেস্ট ডেটা)",
+  "chapters": [
+    {
+      "id": "ch_ge_env",
+      "subjectId": "GEO_ETHICS",
+      "title": "Geography & Environment",
+      "titleBn": "ভূগোল ও পরিবেশ",
+      "description": "জলবায়ু, নদ-নদী ও দুর্যোগ ব্যবস্থাপনা।",
+      "sortOrder": 1,
+      "isPublished": true
+    }
+  ],
+  "topics": [
+    {
+      "id": "tp_ge_river",
+      "subjectId": "GEO_ETHICS",
+      "chapterId": "ch_ge_env",
+      "title": "Rivers of Bangladesh",
+      "titleBn": "বাংলাদেশের নদ-নদী",
+      "summary": "উৎপত্তি ও মোহনা।",
+      "sortOrder": 1,
+      "isPublished": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "mjp_s_ge_q1",
+      "questionText": "বায়ুমণ্ডলের কোন স্তরে ওজোন স্তর অবস্থিত?",
+      "optionA": "ট্রপোমণ্ডল",
+      "optionB": "স্ট্রাটোমণ্ডল",
+      "optionC": "মেসোমণ্ডল",
+      "optionD": "তাপমণ্ডল",
+      "correctOption": 1,
+      "explanation": "সূর্যের অতিবেগুনি রশ্মি শোষণকারী ওজোন স্তর স্ট্রাটোমণ্ডলে অবস্থিত।",
+      "subjectCode": "GEO_ETHICS",
+      "jobSectorCode": "BCS",
+      "chapterId": "ch_ge_env",
+      "topicId": "tp_ge_river",
+      "yearTag": "ভূগোল",
+      "difficulty": 1,
+      "source": "ভূগোল ও পরিবেশ",
+      "isPublished": true
+    }
+  ]
+}

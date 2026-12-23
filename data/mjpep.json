@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "updatedLabel": "বিগত সালের প্রশ্নপত্র তালিকা (টেস্ট ডেটা)",
+  "examPapers": [
+    {
+      "id": "bcs_46",
+      "title": "৪৬তম বিসিএস প্রিলিমিনারি (টেস্ট সেট)",
+      "jobSectorCode": "BCS",
+      "year": "২০২৪",
+      "durationMinutes": 120,
+      "totalMarks": 200,
+      "negativeMarking": 0.5,
+      "questionCountLabel": "নমুনা প্রশ্নপত্র",
+      "description": "৪৬তম বিসিএস প্রিলিমিনারির নমুনা MCQ সিঙ্ক যাচাইয়ের জন্য।",
+      "sortOrder": 1,
+      "isPublished": true,
+      "publishedDate": "2026-12-20"
+    },
+    {
+      "id": "bank_so_25",
+      "title": "সমন্বিত ব্যাংক সিনিয়র অফিসার (নমুনা)",
+      "jobSectorCode": "BANK",
+      "year": "২০২৫",
+      "durationMinutes": 60,
+      "totalMarks": 100,
+      "negativeMarking": 0.25,
+      "questionCountLabel": "নমুনা প্রশ্নপত্র",
+      "description": "ব্যাংক নিয়োগ পরীক্ষার নমুনা প্রশ্নপত্র।",
+      "sortOrder": 2,
+      "isPublished": true,
+      "publishedDate": "2026-12-22"
+    }
+  ]
+}

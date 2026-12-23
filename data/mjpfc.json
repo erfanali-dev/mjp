@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "updatedLabel": "ফ্ল্যাশকার্ড (টেস্ট ডেটা)",
+  "flashcards": [
+    {
+      "id": "mjp_fc_1",
+      "frontTitle": "Ubiquitous",
+      "frontHint": "Adjective — Vocabulary",
+      "backAnswer": "সর্বব্যাপী / সব জায়গায় বিদ্যমান",
+      "exampleUsage": "Smartphones have become ubiquitous in daily life.",
+      "subjectCode": "ENGLISH",
+      "sortOrder": 1,
+      "isPublished": true
+    },
+    {
+      "id": "mjp_fc_2",
+      "frontTitle": "মুজিবনগর সরকার শপথ গ্রহণ",
+      "frontHint": "মুক্তিযুদ্ধের গুরুত্বপূর্ণ তারিখ",
+      "backAnswer": "১৭ এপ্রিল ১৯৭১ (বৈদ্যনাথতলা, মেহেরপুর)",
+      "exampleUsage": "মুজিবনগর সরকারের অস্থায়ী রাষ্ট্রপতি ছিলেন সৈয়দ নজরুল ইসলাম।",
+      "subjectCode": "BD_GK",
+      "sortOrder": 2,
+      "isPublished": true
+    }
+  ]
+}

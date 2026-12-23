@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "updatedLabel": "চাকরির বিজ্ঞপ্তি (টেস্ট ডেটা)",
+  "jobCirculars": [
+    {
+      "id": "mjp_jc_1",
+      "title": "৪৭তম বিসিএস ও নন-ক্যাডার নিয়োগ প্রস্তুতি আপডেট",
+      "organization": "বাংলাদেশ সরকারি কর্ম কমিশন (BPSC)",
+      "jobSectorCode": "BCS",
+      "vacancyLabel": "ক্যাডার ও নন-ক্যাডার",
+      "qualification": "স্নাতক/সমমান",
+      "deadlineLabel": "অফিসিয়াল পোর্টাল দেখুন",
+      "daysLeft": 25,
+      "applyUrl": "https://bpsc.gov.bd",
+      "sortOrder": 1,
+      "isPublished": true,
+      "publishedDate": "2026-12-20"
+    },
+    {
+      "id": "mjp_jc_2",
+      "title": "সমন্বিত ব্যাংক সিনিয়র অফিসার নিয়োগ পরীক্ষা (টেস্ট)",
+      "organization": "ব্যাংকার্স সিলেকশন কমিটি (BB)",
+      "jobSectorCode": "BANK",
+      "vacancyLabel": "১,০৫০টি পদ (নমুনা)",
+      "qualification": "যেকোনো বিষয়ে স্নাতকোত্তর",
+      "deadlineLabel": "৩০ জানুয়ারি ২০২৭",
+      "daysLeft": 38,
+      "applyUrl": "https://erecruitment.bb.org.bd",
+      "sortOrder": 2,
+      "isPublished": true,
+      "publishedDate": "2026-12-22"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "updatedLabel": "বাংলা ভাষা ও সাহিত্য (টেস্ট ডেটা)",
+  "chapters": [
+    {
+      "id": "ch_bn_gram",
+      "subjectId": "BANGLA",
+      "title": "Bangla Grammar",
+      "titleBn": "বাংলা ব্যাকরণ",
+      "description": "সমাস, সন্ধি ও কারক।",
+      "sortOrder": 1,
+      "isPublished": true
+    }
+  ],
+  "topics": [
+    {
+      "id": "tp_bn_samas",
+      "subjectId": "BANGLA",
+      "chapterId": "ch_bn_gram",
+      "title": "Samas",
+      "titleBn": "সমাস",
+      "summary": "বিভিন্ন প্রকার সমাসের পরিচয়।",
+      "sortOrder": 1,
+      "isPublished": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "mjp_s_bn_q1",
+      "questionText": "'সিংহপুরুষ' কোন সমাসের উদাহরণ?",
+      "optionA": "দ্বন্দ্ব",
+      "optionB": "উপমিত কর্মধারয়",
+      "optionC": "বহুব্রীহি",
+      "optionD": "তৎপুরুষ",
+      "correctOption": 1,
+      "explanation": "পুরুষ সিংহের ন্যায় — সিংহপুরুষ (উপমিত কর্মধারয় সমাস)।",
+      "subjectCode": "BANGLA",
+      "jobSectorCode": "BCS",
+      "chapterId": "ch_bn_gram",
+      "topicId": "tp_bn_samas",
+      "yearTag": "বাংলা ব্যাকরণ",
+      "difficulty": 2,
+      "source": "বাংলা ব্যাকরণ",
+      "isPublished": true
+    }
+  ]
+}

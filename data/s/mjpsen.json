@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "updatedLabel": "ইংরেজি (টেস্ট ডেটা)",
+  "chapters": [
+    {
+      "id": "ch_en_vocab",
+      "subjectId": "ENGLISH",
+      "title": "Vocabulary",
+      "titleBn": "ভোকাবুলারি ও গ্রামার",
+      "description": "Synonym, Antonym ও Preposition।",
+      "sortOrder": 1,
+      "isPublished": true
+    }
+  ],
+  "topics": [
+    {
+      "id": "tp_en_syn",
+      "subjectId": "ENGLISH",
+      "chapterId": "ch_en_vocab",
+      "title": "Synonyms",
+      "titleBn": "সমার্থক শব্দ",
+      "summary": "গুরুত্বপূর্ণ ইংরেজি শব্দের সমার্থক শব্দ।",
+      "sortOrder": 1,
+      "isPublished": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "mjp_s_en_q1",
+      "questionText": "Choose the correct synonym of 'Benevolent':",
+      "optionA": "Cruel",
+      "optionB": "Kind",
+      "optionC": "Selfish",
+      "optionD": "Harsh",
+      "correctOption": 1,
+      "explanation": "Benevolent means well-meaning and kindly (দয়ালু)।",
+      "subjectCode": "ENGLISH",
+      "jobSectorCode": "BCS",
+      "chapterId": "ch_en_vocab",
+      "topicId": "tp_en_syn",
+      "yearTag": "ইংরেজি",
+      "difficulty": 1,
+      "source": "Vocabulary",
+      "isPublished": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "updatedLabel": "আন্তর্জাতিক বিষয়াবলি (টেস্ট ডেটা)",
+  "chapters": [
+    {
+      "id": "ch_in_un",
+      "subjectId": "INTL_GK",
+      "title": "United Nations",
+      "titleBn": "জাতিসংঘ ও সংস্থা",
+      "description": "জাতিসংঘের গঠন, সদর দপ্তর ও অঙ্গসংস্থা।",
+      "sortOrder": 1,
+      "isPublished": true
+    }
+  ],
+  "topics": [
+    {
+      "id": "tp_in_hq",
+      "subjectId": "INTL_GK",
+      "chapterId": "ch_in_un",
+      "title": "UN Headquarters",
+      "titleBn": "সদর দপ্তর ও সাল",
+      "summary": "গুরুত্বপূর্ণ আন্তর্জাতিক সংস্থার সদর দপ্তর।",
+      "sortOrder": 1,
+      "isPublished": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "mjp_s_in_q1",
+      "questionText": "জাতিসংঘের সদর দপ্তর কোথায় অবস্থিত?",
+      "optionA": "জেনেভা",
+      "optionB": "প্যারিস",
+      "optionC": "নিউ ইয়র্ক",
+      "optionD": "ভিয়েনা",
+      "correctOption": 2,
+      "explanation": "জাতিসংঘের মূল সদর দপ্তর যুক্তরাষ্ট্রের নিউ ইয়র্ক শহরে অবস্থিত।",
+      "subjectCode": "INTL_GK",
+      "jobSectorCode": "BCS",
+      "chapterId": "ch_in_un",
+      "topicId": "tp_in_hq",
+      "yearTag": "সাধারণ জ্ঞান",
+      "difficulty": 1,
+      "source": "আন্তর্জাতিক",
+      "isPublished": true
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "updatedLabel": "দৈনিক MCQ (টেস্ট ডেটা)",
+  "questions": [
+    {
+      "id": "mjp_dm_1",
+      "questionText": "বাংলাদেশের ২০২৬ সালের জাতীয় বাজেটে শিক্ষা ও প্রযুক্তি খাতে সর্বাধিক কোন প্রকল্পকে অগ্রাধিকার দেওয়া হয়েছে?",
+      "optionA": "স্মার্ট ক্লাসরুম ও কারিগরি দক্ষতা উন্নয়ন",
+      "optionB": "শুধুমাত্র অবকাঠামো খাত",
+      "optionC": "আমদানি শুল্ক বৃদ্ধি",
+      "optionD": "কোনোটিই নয়",
+      "correctOption": 0,
+      "explanation": "কারিগরি শিক্ষা, ডিজিটাল ল্যাব ও যুব দক্ষতা উন্নয়নে সমন্বিত বরাদ্দ দেওয়া হয়েছে।",
+      "subjectCode": "BD_GK",
+      "jobSectorCode": "BCS",
+      "examPaperId": "bcs_46",
+      "yearTag": "২০২৬",
+      "isDailyMcq": true,
+      "difficulty": 2,
+      "source": "Daily Test Set",
+      "isPublished": true,
+      "publishedDate": "2026-12-23"
+    },
+    {
+      "id": "mjp_dm_2",
+      "questionText": "বাংলাদেশের সংবিধানের কত নম্বর অনুচ্ছেদে মৌলিক অধিকার বলবৎ করার অধিকার দেওয়া হয়েছে?",
+      "optionA": "অনুচ্ছেদ ২৭",
+      "optionB": "অনুচ্ছেদ ৪৪",
+      "optionC": "অনুচ্ছেদ ৪১",
+      "optionD": "অনুচ্ছেদ ৩২",
+      "correctOption": 1,
+      "explanation": "সংবিধানের ৪৪ অনুচ্ছেদে মৌলিক অধিকার বলবৎ করার জন্য হাইকোর্ট বিভাগে রিট করার অধিকার নিশ্চিত করা হয়েছে।",
+      "subjectCode": "BD_GK",
+      "jobSectorCode": "BCS",
+      "examPaperId": "bcs_46",
+      "yearTag": "২০২৬",
+      "isDailyMcq": true,
+      "difficulty": 2,
+      "source": "Daily Test Set",
+      "isPublished": true,
+      "publishedDate": "2026-12-23"
+    }
+  ]
+}

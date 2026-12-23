@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "updatedLabel": "বাংলাদেশ বিষয়াবলি (টেস্ট ডেটা)",
+  "chapters": [
+    {
+      "id": "ch_bd_const",
+      "subjectId": "BD_GK",
+      "title": "Constitution of Bangladesh",
+      "titleBn": "বাংলাদেশের সংবিধান",
+      "description": "মূলনীতি, মৌলিক অধিকার ও সংশোধনী।",
+      "sortOrder": 1,
+      "isPublished": true
+    }
+  ],
+  "topics": [
+    {
+      "id": "tp_bd_rights",
+      "subjectId": "BD_GK",
+      "chapterId": "ch_bd_const",
+      "title": "Fundamental Rights",
+      "titleBn": "মৌলিক অধিকার",
+      "summary": "অনুচ্ছেদ ২৬ থেকে ৪৭ পর্যন্ত।",
+      "sortOrder": 1,
+      "isPublished": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "mjp_s_bd_q1",
+      "questionText": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান কবে কার্যকর হয়?",
+      "optionA": "৪ নভেম্বর ১৯৭২",
+      "optionB": "১৬ ডিসেম্বর ১৯৭২",
+      "optionC": "১০ জানুয়ারি ১৯৭২",
+      "optionD": "২৬ মার্চ ১৯৭৩",
+      "correctOption": 1,
+      "explanation": "৪ নভেম্বর ১৯৭২ সালে সংবিধান গৃহীত হয় এবং ১৬ ডিসেম্বর ১৯৭২ সালে কার্যকর হয়।",
+      "subjectCode": "BD_GK",
+      "jobSectorCode": "BCS",
+      "chapterId": "ch_bd_const",
+      "topicId": "tp_bd_rights",
+      "yearTag": "বিসিএস",
+      "difficulty": 1,
+      "source": "সংবিধান",
+      "isPublished": true
+    }
+  ]
+}

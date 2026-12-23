@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "updatedLabel": "অ্যাপ ঘোষণা ও নোটিশ (টেস্ট ডেটা)",
+  "announcements": [
+    {
+      "id": "mjp_an_1",
+      "title": "মডুলার ডেটাবেজ সিঙ্ক চালু হয়েছে",
+      "body": "এখন থেকে প্রতিটি সেকশনের নতুন প্রশ্ন ও চাকরির বিজ্ঞপ্তি আরও দ্রুত ও কম ডেটায় আপডেট হবে।",
+      "category": "APP_ANNOUNCEMENT",
+      "priority": "NORMAL",
+      "deepLink": "",
+      "actionLabel": "",
+      "actionUrl": "",
+      "sortOrder": 1,
+      "isPinned": true,
+      "isPublished": true,
+      "publishedDate": "2026-12-23",
+      "expiresAtEpochMillis": 0
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "updatedLabel": "স্টাডি ম্যাটেরিয়াল ও নোট (টেস্ট ডেটা)",
+  "studyMaterials": [
+    {
+      "id": "mjp_sm_1",
+      "subjectId": "BD_GK",
+      "chapterId": "ch_bd_const",
+      "topicId": "tp_bd_rights",
+      "title": "বাংলাদেশের সংবিধান: গুরুত্বপূর্ণ অনুচ্ছেদ সারসংক্ষেপ",
+      "summary": "প্রিলিমিনারিতে সবচেয়ে বেশি আসা মৌলিক অধিকার ও রাষ্ট্র পরিচালনার মূলনীতি।",
+      "contentBody": "অনুচ্ছেদ ২৭: আইনের দৃষ্টিতে সমতা।\nঅনুচ্ছেদ ২৮: ধর্ম প্রভৃতি কারণে বৈষম্য।\nঅনুচ্ছেদ ৩২: জীবন ও ব্যক্তি স্বাধীনতার অধিকার।\nঅনুচ্ছেদ ৪৪: মৌলিক অধিকার বলবৎ করার অধিকার।",
+      "materialType": "NOTE",
+      "resourceUrl": "",
+      "readTimeMinutes": 5,
+      "sortOrder": 1,
+      "isPublished": true,
+      "publishedDate": "2026-12-23"
+    },
+    {
+      "id": "mjp_sm_2",
+      "subjectId": "BANGLA",
+      "chapterId": "ch_bn_gram",
+      "topicId": "tp_bn_samas",
+      "title": "সমাস চেনার সহজ কৌশল (নমুনা)",
+      "summary": "দ্বন্দ্ব, কর্মধারয় ও বহুব্রীহি সমাস দ্রুত আলাদা করার সংক্ষিপ্ত নোট।",
+      "contentBody": "দ্বন্দ্ব: উভয় পদের অর্থ প্রাধান্য পায় (মা-বাবা)।\nকর্মধারয়: পরপদের অর্থ প্রধান (নীলপদ্ম)।\nবহুব্রীহি: ভিন্ন অর্থ বোঝায় (নীলকণ্ঠ)।",
+      "materialType": "SHORTCUT",
+      "resourceUrl": "",
+      "readTimeMinutes": 4,
+      "sortOrder": 2,
+      "isPublished": true,
+      "publishedDate": "2026-12-23"
+    }
+  ]
+}

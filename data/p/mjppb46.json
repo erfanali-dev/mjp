@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "updatedLabel": "৪৬তম বিসিএস প্রশ্নপত্র (টেস্ট ডেটা)",
+  "questions": [
+    {
+      "id": "mjp_p_b46_q1",
+      "questionText": "বাংলাদেশের জাতীয় সংসদ কয় কক্ষবিশিষ্ট?",
+      "optionA": "এক কক্ষবিশিষ্ট",
+      "optionB": "দুই কক্ষবিশিষ্ট",
+      "optionC": "তিন কক্ষবিশিষ্ট",
+      "optionD": "চার কক্ষবিশিষ্ট",
+      "correctOption": 0,
+      "explanation": "বাংলাদেশের জাতীয় সংসদ এক কক্ষবিশিষ্ট আইনসভা।",
+      "subjectCode": "BD_GK",
+      "jobSectorCode": "BCS",
+      "examPaperId": "bcs_46",
+      "yearTag": "২০২৪",
+      "difficulty": 1,
+      "source": "৪৬তম বিসিএস (নমুনা)",
+      "isPublished": true
+    },
+    {
+      "id": "mjp_p_b46_q2",
+      "questionText": "কোনটি মৌলিক রঙের অন্তর্ভুক্ত নয়?",
+      "optionA": "লাল",
+      "optionB": "নীল",
+      "optionC": "সবুজ",
+      "optionD": "হলুদ",
+      "correctOption": 3,
+      "explanation": "আলোর তিনটি মৌলিক রং হলো লাল, সবুজ ও নীল (RGB)।",
+      "subjectCode": "SCIENCE_ICT",
+      "jobSectorCode": "BCS",
+      "examPaperId": "bcs_46",
+      "yearTag": "২০২৪",
+      "difficulty": 1,
+      "source": "৪৬তম বিসিএস (নমুনা)",
+      "isPublished": true
+    }
+  ]
+}

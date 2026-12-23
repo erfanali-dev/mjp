@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "updatedLabel": "YouTube ভিডিও সমাধান (টেস্ট ডেটা)",
+  "videoSolutionSettings": {
+    "sectionEnabled": true,
+    "sectionTitle": "ভিডিও সমাধান ও ক্লাস",
+    "sectionSubtitle": "YouTube শর্টস ও বিস্তারিত ব্যাখ্যা",
+    "showShorts": true,
+    "showLongVideos": true,
+    "showFeatured": true,
+    "showViewAll": true,
+    "maxHomeVideos": 6
+  },
+  "videoSolutions": [
+    {
+      "id": "mjp_vs_1",
+      "title": "বিসিএস গণিত শর্টকাট ক্লাস (নমুনা লিংক)",
+      "description": "আপনার নিজের YouTube ভিডিওর ID এবং URL দিয়ে এখানে প্রতিস্থাপন করুন।",
+      "videoType": "long",
+      "youtubeVideoId": "M7lc1UVf-VE",
+      "youtubeUrl": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+      "subjectId": "MATH",
+      "category": "গণিত",
+      "durationSeconds": 212,
+      "sortOrder": 1,
+      "isFeatured": true,
+      "isPublished": true,
+      "publishedDate": "2026-12-23"
+    }
+  ]
+}

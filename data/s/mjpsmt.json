@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "updatedLabel": "গাণিতিক যুক্তি ও মানসিক দক্ষতা (টেস্ট ডেটা)",
+  "chapters": [
+    {
+      "id": "ch_mt_arith",
+      "subjectId": "MATH",
+      "title": "Arithmetic",
+      "titleBn": "পাটিগণিত",
+      "description": "শতকরা, লাভ-ক্ষতি ও অনুপাত।",
+      "sortOrder": 1,
+      "isPublished": true
+    }
+  ],
+  "topics": [
+    {
+      "id": "tp_mt_pct",
+      "subjectId": "MATH",
+      "chapterId": "ch_mt_arith",
+      "title": "Percentage",
+      "titleBn": "শতকরা",
+      "summary": "শতকরা ও ভগ্নাংশ সম্পর্কিত সমস্যা।",
+      "sortOrder": 1,
+      "isPublished": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "mjp_s_mt_q1",
+      "questionText": "২০০ এর ২৫% সমান কত?",
+      "optionA": "২৫",
+      "optionB": "৪০",
+      "optionC": "৫০",
+      "optionD": "৭৫",
+      "correctOption": 2,
+      "explanation": "২০০ × ২৫/১০০ = ৫০।",
+      "subjectCode": "MATH",
+      "jobSectorCode": "BCS",
+      "chapterId": "ch_mt_arith",
+      "topicId": "tp_mt_pct",
+      "yearTag": "গণিত",
+      "difficulty": 1,
+      "source": "পাটিগণিত",
+      "isPublished": true
+    }
+  ]
+}
