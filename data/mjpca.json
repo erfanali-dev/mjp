@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "updatedLabel": "সাম্প্রতিক সাধারণ জ্ঞান (টেস্ট ডেটা)",
+  "version": 2,
+  "updatedLabel": "আপডেট: 2026-12-28",
   "currentAffairs": [
     {
       "id": "mjp_ca_1",
@@ -23,6 +23,26 @@
       "sortOrder": 2,
       "isPublished": true,
       "publishedDate": "2026-12-21"
+    }
+  ],
+  "questions": [
+    {
+      "id": "gh_q_1798444861261",
+      "questionText": "test",
+      "optionA": "h",
+      "optionB": "bd",
+      "optionC": "dhd",
+      "optionD": "dh",
+      "correctOption": 1,
+      "explanation": "ব্যাখ্যা শিগগিরই যুক্ত হবে।",
+      "subjectCode": "BANGLADESH_AFFAIRS",
+      "jobSectorCode": "BCS",
+      "yearTag": "২০২৫",
+      "isDailyMcq": false,
+      "difficulty": 2,
+      "isPublished": true,
+      "publishedDate": "2026-12-28",
+      "sortOrder": 1
     }
   ]
 }
