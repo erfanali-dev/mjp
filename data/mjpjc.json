@@ -1,20 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "updatedLabel": "আপডেট: 2027-01-02",
-  "jobCirculars": [
-    {
-      "id": "jc_1798810112862",
-      "title": "mmmm",
-      "organization": "mmmm",
-      "jobSectorCode": "PSC",
-      "vacancyLabel": "2234",
-      "qualification": "hsb",
-      "deadlineLabel": "17283",
-      "daysLeft": 15,
-      "applyUrl": "google.com",
-      "isPublished": true,
-      "publishedDate": "2027-01-01",
-      "sortOrder": 5
-    }
-  ]
+  "jobCirculars": []
 }
