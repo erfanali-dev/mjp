@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "updatedLabel": "আপডেট: 2027-01-02",
   "videoSolutionSettings": {
     "sectionEnabled": true,
@@ -24,7 +24,7 @@
       "durationSeconds": 212,
       "sortOrder": 1,
       "isFeatured": true,
-      "isPublished": false,
+      "isPublished": true,
       "publishedDate": "2026-12-23"
     }
   ]
