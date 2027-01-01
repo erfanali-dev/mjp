@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "updatedLabel": "আপডেট: 2027-01-01",
   "questions": [
     {
@@ -18,7 +18,7 @@
       "isDailyMcq": true,
       "difficulty": 2,
       "source": "Daily Test Set",
-      "isPublished": false,
+      "isPublished": true,
       "publishedDate": "2026-12-23"
     },
     {
