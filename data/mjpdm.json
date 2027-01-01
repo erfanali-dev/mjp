@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "updatedLabel": "দৈনিক MCQ (টেস্ট ডেটা)",
+  "version": 2,
+  "updatedLabel": "আপডেট: 2027-01-01",
   "questions": [
     {
       "id": "mjp_dm_1",
@@ -18,7 +18,7 @@
       "isDailyMcq": true,
       "difficulty": 2,
       "source": "Daily Test Set",
-      "isPublished": true,
+      "isPublished": false,
       "publishedDate": "2026-12-23"
     },
     {
