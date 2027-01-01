@@ -1,21 +1,7 @@
 {
-  "version": 6,
+  "version": 7,
   "updatedLabel": "আপডেট: 2027-01-02",
   "jobCirculars": [
-    {
-      "id": "mjp_jc_1",
-      "title": "৪৭তম বিসিএস ও নন-ক্যাডার নিয়োগ প্রস্তুতি আপডেট",
-      "organization": "বাংলাদেশ সরকারি কর্ম কমিশন (BPSC)",
-      "jobSectorCode": "BCS",
-      "vacancyLabel": "ক্যাডার ও নন-ক্যাডার",
-      "qualification": "স্নাতক\/সমমান",
-      "deadlineLabel": "অফিসিয়াল পোর্টাল দেখুন",
-      "daysLeft": 25,
-      "applyUrl": "https:\/\/bpsc.gov.bd",
-      "sortOrder": 1,
-      "isPublished": true,
-      "publishedDate": "2026-12-20"
-    },
     {
       "id": "jc_1798806008787",
       "title": "hi test",
