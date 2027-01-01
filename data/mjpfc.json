@@ -1,12 +1,12 @@
 {
-  "version": 1,
-  "updatedLabel": "ফ্ল্যাশকার্ড (টেস্ট ডেটা)",
+  "version": 2,
+  "updatedLabel": "আপডেট: 2027-01-02",
   "flashcards": [
     {
       "id": "mjp_fc_1",
       "frontTitle": "Ubiquitous",
       "frontHint": "Adjective — Vocabulary",
-      "backAnswer": "সর্বব্যাপী / সব জায়গায় বিদ্যমান",
+      "backAnswer": "সর্বব্যাপী \/ সব জায়গায় বিদ্যমান",
       "exampleUsage": "Smartphones have become ubiquitous in daily life.",
       "subjectCode": "ENGLISH",
       "sortOrder": 1,
@@ -21,6 +21,22 @@
       "subjectCode": "BD_GK",
       "sortOrder": 2,
       "isPublished": true
+    }
+  ],
+  "jobCirculars": [
+    {
+      "id": "jc_1798826689926",
+      "title": "চাকরি",
+      "organization": "চাকি করতে হবে",
+      "jobSectorCode": "PSC",
+      "vacancyLabel": "১২২৮",
+      "qualification": "ssc",
+      "deadlineLabel": "১২-১২-২০২৬",
+      "daysLeft": 15,
+      "applyUrl": "",
+      "isPublished": true,
+      "publishedDate": "2027-01-02",
+      "sortOrder": 1
     }
   ]
 }
