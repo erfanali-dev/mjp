@@ -1,21 +1,7 @@
 {
-  "version": 7,
+  "version": 8,
   "updatedLabel": "আপডেট: 2027-01-02",
   "jobCirculars": [
-    {
-      "id": "jc_1798806008787",
-      "title": "hi test",
-      "organization": "gg test",
-      "jobSectorCode": "PSC",
-      "vacancyLabel": "26883",
-      "qualification": "hsc",
-      "deadlineLabel": "12-32-23",
-      "daysLeft": 15,
-      "applyUrl": "google.com",
-      "isPublished": true,
-      "publishedDate": "2027-01-01",
-      "sortOrder": 4
-    },
     {
       "id": "jc_1798810112862",
       "title": "mmmm",
